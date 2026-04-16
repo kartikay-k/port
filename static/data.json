@@ -1,0 +1,51 @@
+{
+  "personal": {
+    "name": "Kartik",
+    "role": "Software Engineer & Developer",
+    "bio": "A passionate software engineer specializing in scalable applications, APIs, and intelligent systems.",
+    "email": "kartikayk943@gmail.com",
+    "phone": "+91-9905811044",
+    "linkedin": "#",
+    "github": "#"
+  },
+  "education": [
+    {
+      "institution": "RV Institute of Technology and Management, Bengaluru",
+      "degree": "B.E in Information Science and Engineering",
+      "duration": "Oct 2022 – Oct 2026",
+      "cgpa": "7.1"
+    }
+  ],
+  "skills": {
+    "Languages": ["C/C++", "Python", "Java"],
+    "Frontend": ["HTML", "CSS", "JavaScript", "React.js", "Next.js"],
+    "Backend": ["Node.js", "Flask", "MongoDB", "MySQL"],
+    "Tools": ["Git & GitHub", "VS Code", "Eclipse", "Jupyter Notebook", "Power BI"],
+    "Core": ["Data Structures", "Algorithms", "OS", "OOP", "DBMS"]
+  },
+  "projects": [
+    {
+      "name": "AI Career Coach",
+      "stack": ["Next.js", "PostgreSQL", "Prisma", "Google Gemini"],
+      "description": "AI-driven resume enhancement platform with personalized career guidance.",
+      "features": ["Clerk Auth", "Resume Analysis", "Interview Quizzes"]
+    },
+    {
+      "name": "Personal AI Assistant Chatbot",
+      "stack": ["Flask", "LangChain", "Cohere", "Python"],
+      "description": "Conversational AI interface for task support and queries with memory.",
+      "features": ["Context-aware", "Memory-enabled", "Secure API"]
+    },
+    {
+      "name": "Pathfinding Visualizer",
+      "stack": ["React.js", "JavaScript"],
+      "description": "Educational tool for learning algorithms visually.",
+      "features": ["DFS", "BFS", "Dijkstra", "A*", "Animations"]
+    }
+  ],
+  "certifications": [
+    "Java Programming Fundamentals — Infosys Springboard (Mar 2024)",
+    "Software Engineering — Infosys Springboard (Nov 2024)",
+    "Networking Basics — Cisco Networking Academy (Nov 2024)"
+  ]
+}
